@@ -1,0 +1,9 @@
+{
+  "name": "Proof & Control",
+  "short_name": "P&C",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f2efe6",
+  "theme_color": "#14161a",
+  "icons": []
+}
